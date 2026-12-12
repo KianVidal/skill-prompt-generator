@@ -503,3 +503,16 @@ MIT License
 - 基于Claude Code Skills系统
 - Universal Elements Library架构
 - 框架驱动生成理念
+
+
+## Prerequisites
+
+Before installing skill-prompt-generator, make sure you have the following:
+
+| Tool | Version | Notes |
+|------|---------|-------|
+| Java | 21+ | LTS recommended |
+| Maven | 3.9+ | Or Gradle 8.x |
+| Git | 2.40+ | For cloning submodules |
+
+Check versions: `java -version`, `mvn -v`, `git --version`
