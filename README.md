@@ -516,3 +516,24 @@ Before installing skill-prompt-generator, make sure you have the following:
 | Git | 2.40+ | For cloning submodules |
 
 Check versions: `java -version`, `mvn -v`, `git --version`
+
+
+## Code Style
+
+skill-prompt-generator follows standard code style conventions:
+
+- **Java**: Google Java Format (enforced by `spotless`)
+- **Kotlin**: ktlint with `.editorconfig`
+- **SQL**: Uppercase keywords, 2-space indent, trailing commas
+
+### Check & Fix
+```bash
+# Check style
+./mvnw spotless:check
+
+# Auto-fix
+./mvnw spotless:apply
+
+# Static analysis
+./mvnw checkstyle:check pmd:check spotbugs:check
+```
